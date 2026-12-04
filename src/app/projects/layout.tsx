@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Delivered Products & Engineering Portfolio",
+  title: "All Projects",
   description:
-    "Explore 33+ web, SaaS, and mobile products delivered by Sebin Mathew across fintech, logistics, and enterprise ecosystems.",
+    "33+ live web, SaaS and mobile projects Sebin Mathew delivered at Esight Business Solutions, from LMS and CRM platforms to business websites.",
   openGraph: {
-    title: "Delivered Products & Engineering Portfolio | Sebin Mathew",
+    title: "All Projects | Sebin Mathew",
     description:
-      "Explore 33+ web, SaaS, and mobile products delivered by Sebin Mathew across fintech, logistics, and enterprise ecosystems.",
+      "33+ live web, SaaS and mobile projects Sebin Mathew delivered at Esight Business Solutions, from LMS and CRM platforms to business websites.",
   },
 };
 

@@ -1,8 +1,8 @@
 /**
  * @file src/components/home/HeroSection.tsx
- * @description Executive Hero Section for Sebin Mathew
+ * @description Hero section for Sebin Mathew
  * Features: High-impact typography, immediate action CTAs (Contact, WhatsApp, Call, CV),
- * and optimized executive portrait with floating specialty badges.
+ * and portrait with floating specialty badges.
  */
 
 import React from "react";
@@ -44,8 +44,8 @@ export function HeroSection() {
           {/* Subtitle & Bio */}
           <div className="flex flex-col gap-2">
             <p className="font-headline-sm text-headline-sm text-primary-fixed-dim font-medium tracking-tight">
-              <span className="sm:inline block">Technical Project Manager |</span>{" "}
-              <span className="inline-block">Full Stack Developer</span>
+              <span className="sm:inline block">Technical Project Coordinator |</span>{" "}
+              <span className="inline-block">Full-Stack Background</span>
             </p>
             <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl xl:max-w-3xl leading-relaxed">
               {siteConfig.bio}
@@ -135,8 +135,8 @@ export function HeroSection() {
                 <Icons.RefreshCw size={16} />
               </div>
               <div className="flex flex-col">
-                <span className="font-headline-sm text-xs sm:text-label-md font-bold text-on-surface">Pre-Sales</span>
-                <span className="font-label-sm text-[10px] sm:text-label-sm text-on-surface-variant whitespace-nowrap">Scoping</span>
+                <span className="font-headline-sm text-xs sm:text-label-md font-bold text-on-surface">Scoping</span>
+                <span className="font-label-sm text-[10px] sm:text-label-sm text-on-surface-variant whitespace-nowrap">Requirements</span>
               </div>
             </div>
 
@@ -152,7 +152,7 @@ export function HeroSection() {
                   Deploy
                 </span>
                 <span className="font-label-sm text-[10px] sm:text-label-sm text-on-surface-variant whitespace-nowrap">
-                  Cloud
+                  Hosting & DNS
                 </span>
               </div>
             </div>

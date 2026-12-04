@@ -5,6 +5,7 @@ import {
   SiTrello,
   SiNotion,
   SiJavascript,
+  SiTypescript,
   SiReact,
   SiNextdotjs,
   SiNodedotjs,
@@ -186,6 +187,8 @@ export function BrandIcon({ iconKey, size = 28, className = "" }: BrandIconProps
     // Code & Architecture
     case "javascript":
       return <SiJavascript size={size} className={className} />;
+    case "typescript":
+      return <SiTypescript size={size} className={className} />;
     case "react":
       return <SiReact size={size} className={className} />;
     case "nextjs":

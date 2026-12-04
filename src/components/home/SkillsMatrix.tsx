@@ -69,13 +69,13 @@ export function SkillsMatrix() {
         {/* Section Heading */}
         <div className="flex flex-col items-center text-center gap-2 max-w-2xl">
           <span className="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">
-            COMPETENCY MATRIX
+            SKILLS
           </span>
           <h2 className="font-display text-headline-lg font-bold text-on-surface">
             Skills & Tools
           </h2>
           <p className="font-body-md text-body-md text-on-surface-variant">
-            Battle-tested toolchains spanning agile PM frameworks, web engineering, modern AI co-pilots, and cloud infrastructure.
+            The tools I use for planning, building, testing and launching client projects.
           </p>
         </div>
 

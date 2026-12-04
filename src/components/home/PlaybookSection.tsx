@@ -13,7 +13,7 @@ export function PlaybookSection() {
     {
       step: "01",
       title: "Discover",
-      desc: "Client requirement elicitation, user journey mapping & scope definition.",
+      desc: "Meet the client, understand how they work today, and agree the scope.",
       icon: Icons.Compass,
       color: "text-tertiary",
       bgColor: "bg-tertiary/15",
@@ -21,7 +21,7 @@ export function PlaybookSection() {
     {
       step: "02",
       title: "Document (PRD)",
-      desc: "Functional specs, architecture diagrams, user stories & acceptance criteria.",
+      desc: "Write the PRD: features, user stories and acceptance criteria the team can build from.",
       icon: Icons.FileText,
       color: "text-primary",
       bgColor: "bg-primary/15",
@@ -29,7 +29,7 @@ export function PlaybookSection() {
     {
       step: "03",
       title: "Plan (Sprints)",
-      desc: "Backlog grooming, story pointing, sprint planning & resource allocation.",
+      desc: "Break the work into sprints, prioritise the backlog and assign tasks.",
       icon: Icons.Calendar,
       color: "text-secondary",
       bgColor: "bg-secondary/15",
@@ -37,7 +37,7 @@ export function PlaybookSection() {
     {
       step: "04",
       title: "Build & Test",
-      desc: "Agile coordination, API testing in Postman, regression & UAT sign-off.",
+      desc: "Track progress daily, test APIs in Postman, run UAT and get client sign-off.",
       icon: Icons.ShieldCheck,
       color: "text-tertiary",
       bgColor: "bg-tertiary/15",
@@ -45,7 +45,7 @@ export function PlaybookSection() {
     {
       step: "05",
       title: "Launch & Support",
-      desc: "Cloudflare DNS, server provisioning, zero-downtime release & monitoring.",
+      desc: "Set up hosting, DNS, SSL and Cloudflare, go live, and handle post-launch fixes.",
       icon: Icons.Rocket,
       color: "text-primary",
       bgColor: "bg-primary/15",
@@ -64,7 +64,7 @@ export function PlaybookSection() {
             How I Work
           </h2>
           <p className="font-body-md text-body-md text-on-surface-variant max-w-xl">
-            A disciplined, predictable framework converting ambiguous business concepts into battle-ready software.
+            The five steps I follow on every client project, from first meeting to launch.
           </p>
         </div>
 

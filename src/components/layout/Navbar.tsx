@@ -26,11 +26,11 @@ export function Navbar() {
   }, [pathname]);
 
   const navLinks = [
+    { name: "Selected Work", href: "/#case-studies" },
     { name: "About", href: "/#about" },
     { name: "Skills", href: "/#skills" },
     { name: "Process", href: "/#process" },
-    { name: "Projects", href: "/projects", isRoute: true },
-    { name: "Case Studies", href: "/#case-studies" },
+    { name: "All Projects", href: "/projects", isRoute: true },
     { name: "Contact", href: "/contact", isRoute: true },
   ];
 

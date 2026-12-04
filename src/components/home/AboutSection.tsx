@@ -1,6 +1,6 @@
 /**
  * @file src/components/home/AboutSection.tsx
- * @description Executive Profile, Leadership Philosophy & Experience Roadmap
+ * @description About, background story and experience timeline
  * Highlights: Systems engineering discipline, MERN/Next.js foundation,
  * 6 Core Competencies, Career Timeline, and Dubai immediate availability.
  */
@@ -21,7 +21,7 @@ export function AboutSection() {
       color: "text-primary",
       bg: "bg-primary/10",
       border: "border-primary/20",
-      desc: "Functional specs, user stories, acceptance criteria & system architecture",
+      desc: "PRDs, functional specs, user stories and acceptance criteria",
     },
     {
       title: "Agile Delivery",
@@ -29,7 +29,7 @@ export function AboutSection() {
       color: "text-secondary",
       bg: "bg-secondary/10",
       border: "border-secondary/20",
-      desc: "Scrum & Kanban, Jira sprint cadences, backlog grooming & velocity",
+      desc: "Scrum and Kanban, sprint planning and backlog prioritisation in Jira and ClickUp",
     },
     {
       title: "Full-Stack Development",
@@ -37,7 +37,7 @@ export function AboutSection() {
       color: "text-tertiary",
       bg: "bg-tertiary/10",
       border: "border-tertiary/20",
-      desc: "Hands-on MERN stack, Next.js, RESTful APIs, RBAC & database schemas",
+      desc: "JavaScript, TypeScript, SQL, React, Next.js, Node.js and MongoDB",
     },
     {
       title: "QA & UAT",
@@ -45,7 +45,7 @@ export function AboutSection() {
       color: "text-secondary",
       bg: "bg-secondary/10",
       border: "border-secondary/20",
-      desc: "End-to-end test verification, bug triaging, defect resolution & sign-off",
+      desc: "Test coordination, bug triage, UAT and client sign-off",
     },
     {
       title: "Cloud & DevOps",
@@ -53,15 +53,15 @@ export function AboutSection() {
       color: "text-primary",
       bg: "bg-primary/10",
       border: "border-primary/20",
-      desc: "Cloudflare DNS, SSL issuance, hosting environments & zero-downtime cutovers",
+      desc: "Hosting setup, DNS, SSL, Cloudflare, domains and business email",
     },
     {
-      title: "Stakeholder Alignment",
+      title: "Client Communication",
       icon: Icons.CheckCircle2,
       color: "text-tertiary",
       bg: "bg-tertiary/10",
       border: "border-tertiary/20",
-      desc: "Executive communication, client expectation management & risk modeling",
+      desc: "Requirement workshops, solution proposals and progress updates to the CEO and clients",
     },
   ];
 
@@ -73,19 +73,19 @@ export function AboutSection() {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 self-start rounded-full bg-primary/10 text-primary border border-primary/20">
             <span className="w-2 h-2 rounded-full bg-primary"></span>
             <span className="font-label-sm text-label-sm uppercase tracking-wider font-semibold">
-              Executive Profile · Dubai Tech Leadership
+              About · Based in Dubai
             </span>
           </div>
 
           <h2 className="font-display text-display lg:text-[46px] font-bold text-on-surface tracking-tight leading-tight">
-            Bridging Strategic Vision with{" "}
+            From engine test cells to{" "}
             <span className="bg-gradient-to-r from-primary via-primary-container to-secondary bg-clip-text text-transparent">
-              Engineering Execution
+              shipping software
             </span>
           </h2>
 
           <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
-            Technical Project Manager & Full Stack Developer with 33+ commercial software releases. Based in Dubai and immediately available to lead high-velocity product delivery.
+            Technical project coordinator with a full-stack background and 33+ live projects. In Dubai and available to join immediately.
           </p>
         </div>
 
@@ -96,8 +96,8 @@ export function AboutSection() {
               <Icons.Rocket size={20} />
               <span className="font-headline-sm text-xl sm:text-2xl font-bold text-on-surface">33+</span>
             </div>
-            <span className="font-label-md text-xs sm:text-sm font-semibold text-on-surface">Commercial Deliverables</span>
-            <span className="font-body-sm text-[11px] sm:text-xs text-on-surface-variant">SaaS, LMS, Portals & Mobile</span>
+            <span className="font-label-md text-xs sm:text-sm font-semibold text-on-surface">Live Projects</span>
+            <span className="font-body-sm text-[11px] sm:text-xs text-on-surface-variant">Web, SaaS & mobile, in under two years</span>
           </div>
 
           <div className="p-4 sm:p-5 rounded-2xl bg-surface-container-low border border-outline-variant/30 flex flex-col gap-1 shadow-sm">
@@ -105,17 +105,17 @@ export function AboutSection() {
               <Icons.KanbanSquare size={20} />
               <span className="font-headline-sm text-xl sm:text-2xl font-bold text-on-surface">Agile & PRDs</span>
             </div>
-            <span className="font-label-md text-xs sm:text-sm font-semibold text-on-surface">Sprint Governance</span>
+            <span className="font-label-md text-xs sm:text-sm font-semibold text-on-surface">Delivery</span>
             <span className="font-body-sm text-[11px] sm:text-xs text-on-surface-variant">User Stories, Jira & Release UAT</span>
           </div>
 
           <div className="p-4 sm:p-5 rounded-2xl bg-surface-container-low border border-outline-variant/30 flex flex-col gap-1 shadow-sm">
             <div className="flex items-center gap-2 text-tertiary">
               <Icons.Atom size={20} />
-              <span className="font-headline-sm text-xl sm:text-2xl font-bold text-on-surface">MERN & Next.js</span>
+              <span className="font-headline-sm text-xl sm:text-2xl font-bold text-on-surface">Full-Stack</span>
             </div>
-            <span className="font-label-md text-xs sm:text-sm font-semibold text-on-surface">Hands-on Engineering</span>
-            <span className="font-body-sm text-[11px] sm:text-xs text-on-surface-variant">REST APIs & Architecture</span>
+            <span className="font-label-md text-xs sm:text-sm font-semibold text-on-surface">Technical Background</span>
+            <span className="font-body-sm text-[11px] sm:text-xs text-on-surface-variant">JavaScript, TypeScript, SQL, MERN</span>
           </div>
 
           <div className="p-4 sm:p-5 rounded-2xl bg-surface-container-low border border-outline-variant/30 flex flex-col gap-1 shadow-sm">
@@ -127,7 +127,7 @@ export function AboutSection() {
               <span className="font-headline-sm text-xl sm:text-2xl font-bold text-on-surface">Dubai, UAE</span>
             </div>
             <span className="font-label-md text-xs sm:text-sm font-semibold text-on-surface">Immediate Joining</span>
-            <span className="font-body-sm text-[11px] sm:text-xs text-on-surface-variant">Dubai, UAE · Zero Notice Period</span>
+            <span className="font-body-sm text-[11px] sm:text-xs text-on-surface-variant">Visit visa · no notice period</span>
           </div>
         </div>
 
@@ -135,12 +135,12 @@ export function AboutSection() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* LEFT COLUMN: Identity, Competencies & Credentials (5 cols) */}
           <div className="lg:col-span-5 flex flex-col gap-6">
-            {/* Executive Portrait Card */}
+            {/* Portrait Card */}
             <div className="relative rounded-3xl overflow-hidden bg-surface-container-low border border-outline-variant/40 shadow-2xl p-3 flex flex-col gap-4">
               <div className="relative w-full aspect-[4/4.1] rounded-2xl overflow-hidden bg-surface-container-high">
                 <Image
                   src={siteConfig.contact.aboutportraitPath}
-                  alt={`${siteConfig.name} Executive Portrait`}
+                  alt={`Portrait of ${siteConfig.name}`}
                   fill
                   sizes="(max-width: 768px) 100vw, 550px"
                   className="object-cover object-top hover:scale-105 transition-transform duration-700 ease-out"
@@ -159,7 +159,7 @@ export function AboutSection() {
                     </span>
                   </div>
                   <span className="font-label-sm text-[11px] text-tertiary font-medium bg-tertiary/10 px-2.5 py-0.5 rounded-full border border-tertiary/20">
-                    Zero Notice Period
+                    No Notice Period
                   </span>
                 </div>
               </div>
@@ -171,7 +171,7 @@ export function AboutSection() {
                     {siteConfig.name}
                   </h3>
                   <span className="font-label-md text-xs sm:text-sm text-primary font-medium">
-                    Technical Project Manager | Full Stack Developer
+                    {siteConfig.title}
                   </span>
                 </div>
 
@@ -220,7 +220,7 @@ export function AboutSection() {
                   Core Competencies
                 </h3>
                 <p className="font-body-sm text-xs text-on-surface-variant">
-                  Key capabilities engineered across 33+ commercial initiatives
+                  What I do day to day on client projects
                 </p>
               </div>
 
@@ -277,16 +277,16 @@ export function AboutSection() {
             </div>
           </div>
 
-          {/* RIGHT COLUMN: Executive Story, Experience Timeline & Languages (7 cols) */}
+          {/* RIGHT COLUMN: Story, Experience Timeline & Languages (7 cols) */}
           <div className="lg:col-span-7 flex flex-col gap-6">
-            {/* Leadership Overview Card */}
+            {/* Background Story Card */}
             <div className="p-6 sm:p-8 rounded-3xl bg-surface-container-low border border-outline-variant/30 shadow-xl flex flex-col gap-4">
               <div className="flex flex-col gap-1">
                 <span className="font-label-sm text-xs uppercase tracking-wider text-primary font-bold">
-                  LEADERSHIP PHILOSOPHY
+                  MY BACKGROUND
                 </span>
                 <h3 className="font-headline-sm text-xl sm:text-2xl font-bold text-on-surface">
-                  The Technical Project Manager Advantage
+                  How I got here
                 </h3>
               </div>
 
@@ -304,10 +304,10 @@ export function AboutSection() {
                   CAREER TRAJECTORY
                 </span>
                 <h3 className="font-headline-sm text-xl sm:text-2xl font-bold text-on-surface">
-                  Experience Roadmap
+                  Experience
                 </h3>
                 <p className="font-body-sm text-xs sm:text-sm text-on-surface-variant">
-                  Commercial leadership track record delivering products across UAE & global markets
+                  Where I have worked in software
                 </p>
               </div>
 
@@ -355,7 +355,7 @@ export function AboutSection() {
                     {exp.highlights && exp.highlights.length > 0 && (
                       <div className="flex flex-col gap-2 pt-2 border-t border-outline-variant/20">
                         <span className="font-label-sm text-[11px] uppercase tracking-wider text-on-surface font-semibold">
-                          Key Deliverables & Responsibilities:
+                          What I did:
                         </span>
                         <ul className="flex flex-col gap-1.5">
                           {exp.highlights.map((item, hIdx) => (
@@ -379,10 +379,10 @@ export function AboutSection() {
             <div className="p-5 sm:p-6 rounded-3xl bg-surface-container-low border border-outline-variant/30 shadow-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="flex flex-col">
                 <span className="font-label-md text-xs sm:text-sm font-semibold text-on-surface">
-                  Regional & Global Communication
+                  Languages
                 </span>
                 <span className="font-body-sm text-xs text-on-surface-variant">
-                  Multilingual fluency for diverse executive and engineering teams in Dubai
+                  English for work, plus three Indian languages
                 </span>
               </div>
 
