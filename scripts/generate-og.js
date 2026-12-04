@@ -56,15 +56,15 @@ const svg = `
     Sebin Mathew
   </text>
   <text x="190" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="url(#titleGrad)" letter-spacing="0.5">
-    TECHNICAL PROJECT MANAGER · FULL STACK DEVELOPER
+    TECHNICAL PROJECT COORDINATOR · FULL-STACK BACKGROUND
   </text>
 
   <!-- Core Proposition -->
   <text x="70" y="305" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="400" fill="#CBD5E1">
-    Bridging complex stakeholder visions with cross-functional engineering execution.
+    33+ live web, SaaS and mobile projects, from requirements to launch.
   </text>
   <text x="70" y="342" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#94A3B8">
-    PRD Documentation · Agile Sprint Cadence · QA &amp; UAT Verification · Production Deployment
+    PRDs · Sprint Planning · QA &amp; UAT · Hosting, DNS &amp; Launch
   </text>
 
   <!-- Stats Grid / Badges -->
@@ -72,27 +72,27 @@ const svg = `
     <!-- Stat 1 -->
     <rect x="0" y="0" width="240" height="88" rx="16" fill="#161922" stroke="rgba(161, 161, 170, 0.2)" stroke-width="1" />
     <text x="24" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#2DD4BF">33+</text>
-    <text x="24" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#94A3B8">Delivered Products</text>
+    <text x="24" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#94A3B8">Live Projects</text>
 
     <!-- Stat 2 -->
     <rect x="260" y="0" width="240" height="88" rx="16" fill="#161922" stroke="rgba(161, 161, 170, 0.2)" stroke-width="1" />
-    <text x="284" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#A78BFA">100%</text>
-    <text x="284" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#94A3B8">CSAT Rating</text>
+    <text x="284" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#A78BFA">2,000+</text>
+    <text x="284" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#94A3B8">Students on an LMS app</text>
 
     <!-- Stat 3 -->
     <rect x="520" y="0" width="260" height="88" rx="16" fill="#161922" stroke="rgba(161, 161, 170, 0.2)" stroke-width="1" />
-    <text x="544" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FB923C">End-to-End</text>
-    <text x="544" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#94A3B8">Lifecycle Ownership</text>
+    <text x="544" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#FB923C">318</text>
+    <text x="544" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#94A3B8">Marketplace listings</text>
 
     <!-- Stat 4 -->
     <rect x="800" y="0" width="260" height="88" rx="16" fill="#161922" stroke="rgba(161, 161, 170, 0.2)" stroke-width="1" />
-    <text x="824" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#38BDF8">MERN · Next</text>
-    <text x="824" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#94A3B8">Full-Stack Foundation</text>
+    <text x="824" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#38BDF8">Full-Stack</text>
+    <text x="824" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#94A3B8">JS · TS · SQL · MERN</text>
   </g>
 
   <!-- Bottom URL / Branding -->
   <text x="70" y="545" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#64748B">
-    sebinmathew.com · Dubai, UAE · Immediate Joiner
+    sebin-mathew-portfolio.vercel.app · Dubai, UAE · Immediate Joiner
   </text>
 </svg>
 `;

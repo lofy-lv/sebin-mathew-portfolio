@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 
 export const runtime = "nodejs";
-export const alt = "Sebin Mathew — Technical Project Manager | Full Stack Developer";
+export const alt = "Sebin Mathew, Technical Project Coordinator";
 export const size = {
   width: 1200,
   height: 630,
@@ -86,9 +86,9 @@ export default async function Image() {
               fontWeight: 500,
             }}
           >
-            <span>PMP · CSM</span>
+            <span>33+ live projects</span>
             <span>•</span>
-            <span>100% CSAT</span>
+            <span>Available in Dubai</span>
           </div>
         </div>
 
@@ -142,7 +142,7 @@ export default async function Image() {
                 color: "transparent",
               }}
             >
-              Technical Project Manager · Full Stack Developer
+              Technical Project Coordinator · Full-Stack Background
             </div>
           </div>
         </div>

@@ -14,7 +14,7 @@ export function ContactForm() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
-    projectType: "Technical PM / Product Owner",
+    projectType: "Technical Project Coordinator / Junior TPM",
     message: "",
   });
 
@@ -54,7 +54,7 @@ export function ContactForm() {
         setFormData({
           name: "",
           email: "",
-          projectType: "Technical PM / Product Owner",
+          projectType: "Technical Project Coordinator / Junior TPM",
           message: "",
         });
       } else {
@@ -78,7 +78,7 @@ export function ContactForm() {
           Send a Direct Message
         </h3>
         <p className="font-body-sm text-body-sm text-on-surface-variant">
-          Messages route silently to Sebin&apos;s direct inbox. Guaranteed response within 24 hours.
+          Your message goes straight to my email inbox.
         </p>
       </div>
 
@@ -91,7 +91,7 @@ export function ContactForm() {
             Message Dispatched!
           </h4>
           <p className="font-body-md text-body-md text-on-surface-variant max-w-sm">
-            Thank you for reaching out. I will review your requirements and reply to your email within 24 hours.
+            Thanks for reaching out. I'll reply to your email as soon as I can.
           </p>
           <button
             onClick={() => setStatus("idle")}
@@ -136,7 +136,7 @@ export function ContactForm() {
             {/* Engagement Type */}
             <div className="flex flex-col gap-1.5 min-w-0">
               <label className="font-label-md text-label-md text-on-surface font-semibold">
-                Engagement Nature
+                Role Type
               </label>
               <div className="relative w-full min-w-0">
                 <select
@@ -144,8 +144,8 @@ export function ContactForm() {
                   onChange={(e) => setFormData({ ...formData, projectType: e.target.value })}
                   className="w-full max-w-full truncate px-4 py-3 pr-10 rounded-xl bg-surface-container-high border border-outline-variant/30 text-on-surface focus:outline-none focus:ring-2 focus:ring-primary font-body-md text-body-md cursor-pointer appearance-none"
                 >
-                  <option value="Technical PM / Product Owner" className="bg-[#1e1f25] text-[#e2e2e9]">
-                    Technical PM / Product Owner
+                  <option value="Technical Project Coordinator / Junior TPM" className="bg-[#1e1f25] text-[#e2e2e9]">
+                    Technical Project Coordinator / Junior TPM
                   </option>
                   <option value="Full-Stack Developer (MERN / Next.js)" className="bg-[#1e1f25] text-[#e2e2e9]">
                     Full-Stack Developer (MERN / Next.js)
