@@ -1,8 +1,7 @@
 /**
  * @file src/components/home/ImpactStrip.tsx
- * @description High-Level Commercial Impact Metrics Bar
- * Showcases: 33+ Live Deliverables, Full-Spectrum Architecture, SDLC Leadership,
- * and Dubai immediate availability status.
+ * @description Headline numbers bar: projects shipped, students, listings, availability.
+ * Every number here can be checked on a live product.
  */
 
 import React from "react";
@@ -13,31 +12,31 @@ export function ImpactStrip() {
     {
       value: "33+",
       title: "Live Projects",
-      subtitle: "Web, SaaS & Mobile Deployments",
+      subtitle: "Web, SaaS & mobile, shipped in under two years",
       icon: Icons.Rocket,
       gradient: "from-primary to-secondary",
       iconColor: "text-primary",
     },
     {
-      value: "Full-Spec",
-      title: "Full-Spectrum",
-      subtitle: "Web · SaaS · Mobile · AI Platforms",
-      icon: Icons.Cpu,
+      value: "2,000+",
+      title: "Students",
+      subtitle: "On the Creative Stitching LMS app we rebuilt",
+      icon: Icons.School,
       gradient: "from-tertiary to-primary",
       iconColor: "text-tertiary",
     },
     {
-      value: "SDLC",
-      title: "End-to-End",
-      subtitle: "PRD to deployment, full SDLC",
-      icon: Icons.RefreshCw,
+      value: "318",
+      title: "Live Listings",
+      subtitle: "On the KeralaPlots property marketplace",
+      icon: Icons.Home,
       gradient: "from-secondary to-primary-container",
       iconColor: "text-secondary",
     },
     {
       value: "Dubai",
       title: "Dubai, UAE",
-      subtitle: "Available Immediately · Zero Notice",
+      subtitle: "Available immediately · No notice period",
       icon: Icons.MapPin,
       gradient: "from-tertiary to-secondary",
       iconColor: "text-tertiary",

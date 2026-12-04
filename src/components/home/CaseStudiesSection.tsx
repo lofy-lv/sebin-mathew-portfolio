@@ -1,8 +1,7 @@
 /**
  * @file src/components/home/CaseStudiesSection.tsx
- * @description In-Depth Enterprise Case Studies
- * Highlights deep-dive problem, solution, deliverables, and architecture metrics
- * for flagship client shipments.
+ * @description Case studies for the three flagship projects.
+ * Every number shown can be checked on the live product.
  */
 
 "use client";
@@ -25,6 +24,7 @@ interface CaseStudyDetail {
   solution: string;
   deliverables: string[];
   metrics: { label: string; value: string }[];
+  liveUrl: string;
 }
 
 export function CaseStudiesSection() {
@@ -32,107 +32,89 @@ export function CaseStudiesSection() {
 
   const caseStudies: CaseStudyDetail[] = [
     {
-      id: "virtune-realtors",
-      tags: ["AI Property Matching", "Real Estate CRM", "Next.js & MERN"],
+      id: "creative-stitching",
+      tags: ["EdTech LMS", "Flutter App", "App Rescue"],
       tagColor: "bg-primary/20 text-primary",
       buttonColor: "text-primary hover:bg-primary hover:text-on-primary",
-      title: "Virtune Realtors: AI Property Matching & Real Estate CRM",
+      title: "Creative Stitching: Rescuing and Rebuilding a Stitching LMS App",
       role: "Technical Project Manager",
       organization: "Esight Business Solutions",
+      liveUrl: "https://creativestitching.in",
       description:
-        "Led end-to-end product discovery, PRD authoring, and sprint delivery for an AI-powered property recommendation engine, cutting agent matchmaking time by 60%.",
+        "Took over a failing learning app with 2,000+ students, recovered its code, domain and accounts, and led a rebuild that fixed streaming, load and plan-expiry problems.",
       problem:
-        "Real estate brokers faced high triage latency manually evaluating client criteria against massive luxury listing inventories, leading to missed client conversion windows.",
+        "The client came to us with an existing app serving 2,000+ students, but its code, domain and accounts were scattered and nobody had the full picture. Videos could not stream, so students had to download every lesson and ran out of storage. The app struggled under its student load, and plans were not tracked, so students whose plans had expired could keep watching.",
       solution:
-        "Architected an automated vector similarity scoring engine with Next.js and FastAPI, integrated real-time webhook updates, and managed 2-week agile sprints with bi-weekly client demo cadence.",
+        "Our team recovered and organised every asset and gave the client a full documentation pack. I then led requirements and delivery of a new Flutter app with cached video streaming, lessons released on a schedule, plan-based and lifetime access with automatic expiry, and admin tools to create courses, add students manually and track their progress.",
       deliverables: [
-        "Comprehensive 45-page Functional PRD with architecture diagrams and API specs",
-        "Jira backlog grooming with user stories and Gherkin acceptance criteria",
-        "Role-Based Access Control (RBAC) matrix for brokers, branch managers, and admins",
-        "Comprehensive UAT testing with Postman test suites and regression checklists",
+        "Recovery and documentation of the old app's code, domain and accounts",
+        "Requirements and PRD for the new app and admin panel",
+        "Drip scheduling: admins set the release date and number of lessons per course",
+        "Plan, lifetime-access and automatic expiry rules",
+        "Queued uploads for long videos, plus streaming with caching",
+        "Easy registration, course purchase and complaint tickets for students",
       ],
       metrics: [
-        { label: "Triage Latency", value: "-60%" },
-        { label: "Sprint Velocity", value: "98% On-Time" },
-        { label: "Platform Uptime", value: "99.9%" },
+        { label: "Students", value: "2,000+" },
+        { label: "Play Store", value: "5K+" },
+        { label: "Plan Expiry", value: "Automatic" },
       ],
     },
     {
-      id: "connective-india",
-      tags: ["MSME Ecosystem", "Workflow Automation", "API Gateway"],
+      id: "virtune-realtors",
+      tags: ["Real Estate CRM", "AI Matching", "Lead Management"],
       tagColor: "bg-tertiary/20 text-tertiary",
       buttonColor: "text-tertiary hover:bg-tertiary hover:text-on-tertiary",
-      title: "Connective India: MSME Digital Ecosystem & Multi-Service Hub",
+      title: "Virtune Realtors: Real Estate Website and AI-Assisted CRM",
       role: "Technical Project Manager",
       organization: "Esight Business Solutions",
+      liveUrl: "https://virtunerealtors.com",
       description:
-        "Governed technical specifications, third-party vendor integrations, and role-based permissions across 5+ regional business modules with automated status sync.",
+        "Worked out what a two-person property agency needed, proposed a website plus CRM, and led delivery. The site now runs 70+ live listings and the team has grown to five.",
       problem:
-        "MSME vendors and field verification officers operated in fragmented silos with manual paper-based identity checks and disjointed procurement pipelines.",
+        "The owner and his wife were managing properties, agents and customers on their own. They had no website bringing in leads, no system for following leads up, and no way to give each client a personal shortlist of properties.",
       solution:
-        "Engineered a unified digital verification portal with dynamic digital ID generation, multi-tier admin approval hierarchies, and secure AWS S3 document vault storage.",
+        "After studying how they worked, I proposed putting their listings on a website to bring in leads, backed by a CMS and CRM with AI assistance. The CRM publishes listings to the website, captures web and manual leads, tracks follow-up and conversion, suggests properties that match each lead's preferences, and includes an AI chatbot for looking up client and property details.",
       deliverables: [
-        "Detailed System Architecture and Entity Relationship Diagrams (ERDs)",
-        "Daily scrum coordination across 6 frontend and backend software engineers",
-        "Field inspection digital workflows with cryptographic QR identity badges",
-        "Production deployment coordination on Hostinger VPS with zero downtime",
+        "Solution proposal and requirements based on the client's workflow",
+        "Lead capture, follow-up alerts and conversion tracking",
+        "AI property suggestions and an in-CRM AI chatbot",
+        "Automatic WhatsApp messages when a property matches a lead, switchable per lead or for everyone",
+        "Draft listings and agent scheduling for photoshoots and visits",
+        "Admin-defined roles with custom access, so the team could grow",
       ],
       metrics: [
-        { label: "Entities Managed", value: "14,000+" },
-        { label: "Verification Time", value: "3x Faster" },
-        { label: "Paperless Audit", value: "100%" },
+        { label: "Live Listings", value: "70+" },
+        { label: "Team Size", value: "2 → 5" },
+        { label: "Lead Alerts", value: "WhatsApp" },
       ],
     },
     {
-      id: "manwish-online",
-      tags: ["Multi-Tenant SaaS", "RBAC Matrix", "Automated Payouts"],
+      id: "keralaplots",
+      tags: ["Property Marketplace", "AI Search", "Subscriptions"],
       tagColor: "bg-secondary/20 text-secondary",
       buttonColor: "text-secondary hover:bg-secondary hover:text-on-secondary",
-      title: "ManWish Online: Enterprise Multi-Tenant SaaS & Partner Portal",
+      title: "KeralaPlots: Statewide Property Marketplace",
       role: "Technical Project Manager",
       organization: "Esight Business Solutions",
+      liveUrl: "https://keralaplots.com",
       description:
-        "Architected multi-tenant user hierarchies, partner onboarding workflows, and automated financial transaction reconciliation handling high concurrent volumes.",
+        "Ran delivery for a Kerala-wide marketplace for buying, renting and leasing property. It now carries 318 live listings across all 14 districts.",
       problem:
-        "Scaling multi-vendor partner onboarding while preventing commission calculation discrepancies and managing granular access levels across tenant partitions.",
+        "The client wanted one marketplace for buying, renting and leasing property anywhere in Kerala, serving agents, builders and service providers as well as buyers and sellers.",
       solution:
-        "Authored rigorous multi-tenant data isolation specifications, built automated commission reconciliation algorithms, and directed end-to-end UAT sign-off cycles.",
+        "I managed product planning, technical documentation and Agile delivery for property listings with an approval step, advanced and AI-powered search, an AI chat assistant, agent and builder profiles and dashboards, property reels, a service-provider directory, and role-based subscription plans with online payments.",
       deliverables: [
-        "Multi-Tenant Tenant Isolation & Granular RBAC specification documents",
-        "Automated commission settlement math with edge-case dispute workflows",
-        "Sprint delivery schedule tracking in ClickUp with sprint burndown reports",
-        "Cloudflare CDN caching and DDoS protection configuration",
+        "Product planning and technical documentation",
+        "Listing approval and admin management workflows",
+        "Agent and builder dashboards with role-based subscription plans",
+        "Payment gateway integration",
+        "Sprint planning and release coordination",
       ],
       metrics: [
-        { label: "Commission Accuracy", value: "99.99%" },
-        { label: "Partner Onboarding", value: "< 24 Hrs" },
-        { label: "Peak Concurrency", value: "Zero Drops" },
-      ],
-    },
-    {
-      id: "millijobs",
-      tags: ["Talent Marketplace", "Search Optimization", "MERN & REST APIs"],
-      tagColor: "bg-[#38BDF8]/20 text-[#38BDF8]",
-      buttonColor: "text-[#38BDF8] hover:bg-[#38BDF8] hover:text-on-primary",
-      title: "MilliJobs: Scalable Recruitment Engine & Employer Portal",
-      role: "Technical Project Manager",
-      organization: "Esight Business Solutions",
-      description:
-        "Directed product discovery, full-text job indexing architecture, and candidate pipeline tracking, optimizing search speed and scaling employer job postings.",
-      problem:
-        "Recruiters faced dropped applicant submissions and high bounce rates due to unindexed database queries and lack of structured application pipelines during peak hiring seasons.",
-      solution:
-        "Architected full-text search indexing with Express & MongoDB, engineered modular recruiter dashboards with Kanban candidate tracking, and governed weekly agile releases with automated CI/CD.",
-      deliverables: [
-        "Comprehensive Functional PRD covering candidate application funnels & recruiter portals",
-        "High-performance MongoDB indexing strategy achieving sub-100ms multi-filter search",
-        "Candidate pipeline Kanban board specs with automated status notification triggers",
-        "Rigorous end-to-end UAT regression test suites across mobile and desktop browsers",
-      ],
-      metrics: [
-        { label: "Search Latency", value: "< 100ms" },
-        { label: "Funnel Conversion", value: "+45%" },
-        { label: "Application Volume", value: "100k+" },
+        { label: "Live Listings", value: "318" },
+        { label: "Districts", value: "14 / 14" },
+        { label: "Search", value: "AI-Powered" },
       ],
     },
   ];
@@ -145,19 +127,19 @@ export function CaseStudiesSection() {
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-primary"></span>
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">
-              DEEP-DIVE CASE STUDIES
+              CASE STUDIES
             </span>
           </div>
           <h2 className="font-display text-headline-lg font-bold text-on-surface">
-            Signature Case Studies
+            Selected Projects
           </h2>
           <p className="font-body-md text-body-md text-on-surface-variant max-w-2xl">
-            Detailed delivery breakdowns illustrating technical governance, risk mitigation, and architectural velocity.
+            What each client needed, what we built, and numbers you can check on the live product.
           </p>
         </div>
 
-        {/* 4 Case Studies in a 2x2 Responsive Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+        {/* 3 Case Studies */}
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 lg:gap-8 items-stretch">
           {caseStudies.map((cs) => (
             <div
               key={cs.id}
@@ -225,17 +207,27 @@ export function CaseStudiesSection() {
                   <Icons.ArrowRight size={15} />
                 </button>
 
-                <Link
-                  href="/contact"
+                <a
+                  href={cs.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 px-3 py-2 text-on-surface-variant hover:text-on-surface font-label-sm text-xs transition-colors"
                 >
-                  <span>Discuss Project</span>
-                  <Icons.ArrowRight size={12} />
-                </Link>
+                  <span>View Live</span>
+                  <Icons.ExternalLink size={12} />
+                </a>
               </div>
             </div>
           ))}
         </div>
+
+        <Link
+          href="/projects"
+          className="self-start inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-surface-container-high hover:bg-surface-container-highest border border-outline-variant/30 hover:border-primary/40 text-on-surface font-label-md text-label-md font-semibold transition-all"
+        >
+          <span>See all 33+ live projects</span>
+          <Icons.ArrowRight size={16} />
+        </Link>
       </div>
 
       {/* Case Study Modal / Drawer */}
@@ -253,7 +245,7 @@ export function CaseStudiesSection() {
                 {/* Agency Delivery Context */}
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tertiary/10 border border-tertiary/20 text-tertiary font-label-sm text-xs font-semibold self-start">
                   <Icons.CheckCircle2 size={14} />
-                  <span>Delivered as Technical Project Manager at Esight Business Solutions</span>
+                  <span>Delivered at Esight Business Solutions as technical project manager</span>
                 </div>
                 <h3 id="modal-case-title" className="font-display text-headline-sm sm:text-headline-md font-bold text-on-surface">
                   {selectedCase.title}
@@ -286,7 +278,7 @@ export function CaseStudiesSection() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="p-4 rounded-2xl bg-surface-container-high/40 border border-outline-variant/20 flex flex-col gap-2">
                 <span className="font-label-sm text-xs font-bold uppercase tracking-wider text-secondary">
-                  The Problem & Challenge
+                  The Problem
                 </span>
                 <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
                   {selectedCase.problem}
@@ -294,7 +286,7 @@ export function CaseStudiesSection() {
               </div>
               <div className="p-4 rounded-2xl bg-surface-container-high/40 border border-outline-variant/20 flex flex-col gap-2">
                 <span className="font-label-sm text-xs font-bold uppercase tracking-wider text-tertiary">
-                  Technical Architecture & Execution
+                  What We Built
                 </span>
                 <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
                   {selectedCase.solution}
@@ -305,7 +297,7 @@ export function CaseStudiesSection() {
             {/* Core PM Deliverables */}
             <div className="flex flex-col gap-2">
               <span className="font-label-md text-label-md font-bold uppercase tracking-wider text-on-surface">
-                Key TPM Deliverables & Artifacts
+                My Deliverables
               </span>
               <ul className="grid grid-cols-1 gap-2 pt-1">
                 {selectedCase.deliverables.map((d, i) => (
@@ -337,7 +329,7 @@ export function CaseStudiesSection() {
                 onClick={() => setSelectedCase(null)}
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-primary-container to-secondary text-on-primary font-label-md text-label-md font-semibold transition-all"
               >
-                <span>Schedule Deep Dive</span>
+                <span>Ask Me About It</span>
                 <Icons.ArrowRight size={16} />
               </Link>
             </div>
