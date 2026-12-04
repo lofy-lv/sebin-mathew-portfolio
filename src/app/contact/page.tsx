@@ -15,13 +15,13 @@ import { Icons } from "@/components/ui/Icons";
 import { GlowOrb } from "@/components/ui/GlowOrb";
 
 export const metadata: Metadata = {
-  title: "Contact & Dubai Coordinates",
+  title: "Contact",
   description:
-    "Direct contact coordinates for Sebin Mathew — Technical Project Manager & Full Stack Developer based in Dubai. Available immediately for full-time leadership and contract engagements.",
+    "Contact Sebin Mathew, technical project coordinator with a full-stack background. Based in Dubai and available to join immediately.",
   openGraph: {
-    title: "Contact & Dubai Coordinates | Sebin Mathew",
+    title: "Contact | Sebin Mathew",
     description:
-      "Direct contact coordinates for Sebin Mathew — Technical Project Manager & Full Stack Developer based in Dubai. Available immediately for full-time leadership and contract engagements.",
+      "Contact Sebin Mathew, technical project coordinator with a full-stack background. Based in Dubai and available to join immediately.",
   },
 };
 
@@ -85,7 +85,7 @@ export default function ContactPage() {
           </h1>
 
           <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
-            Hiring for a Technical Project Manager, Product Owner, or Full-Stack Developer, or planning a new product build? Share your goals and timeline below, and let’s bring it to launch.
+            Hiring a technical project coordinator or junior technical PM in Dubai? Send me a message or WhatsApp me. I can interview this week and join immediately.
           </p>
         </div>
 
@@ -97,10 +97,10 @@ export default function ContactPage() {
             </div>
             <div className="flex flex-col">
               <span className="font-label-md text-label-md text-on-surface font-semibold">
-                Under 24 Hours
+                Quick Replies
               </span>
               <span className="font-body-sm text-body-sm text-on-surface-variant">
-                Average response SLA for recruiters & clients
+                I check messages daily
               </span>
             </div>
           </div>
@@ -114,7 +114,7 @@ export default function ContactPage() {
                 Dubai, UAE Base
               </span>
               <span className="font-body-sm text-body-sm text-on-surface-variant">
-                Open to in-person workshops, on-site, or hybrid
+                On-site or hybrid, available now
               </span>
             </div>
           </div>
@@ -125,10 +125,10 @@ export default function ContactPage() {
             </div>
             <div className="flex flex-col">
               <span className="font-label-md text-label-md text-on-surface font-semibold">
-                Versatile Engagement
+                Roles I Fit
               </span>
               <span className="font-body-sm text-body-sm text-on-surface-variant">
-                Technical Project Manager | Full Stack Developer
+                Project coordinator · Junior TPM · Developer
               </span>
             </div>
           </div>

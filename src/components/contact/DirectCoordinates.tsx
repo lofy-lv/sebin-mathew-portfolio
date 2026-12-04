@@ -28,10 +28,10 @@ export function DirectCoordinates() {
           Direct Channels
         </div>
         <h3 className="font-headline-sm text-headline-sm font-bold text-on-surface">
-          Direct Coordinates
+          Contact Details
         </h3>
         <p className="font-body-sm text-body-sm text-on-surface-variant">
-          Immediate response for recruitment, enterprise contracts, and leadership inquiries.
+          The fastest way to reach me is WhatsApp or a call.
         </p>
       </div>
 
@@ -189,7 +189,7 @@ export function DirectCoordinates() {
       <div className="p-4 rounded-xl bg-tertiary/10 border border-tertiary/20 flex items-center gap-3 mt-auto">
         <Icons.Sparkles className="text-tertiary shrink-0" size={20} />
         <span className="font-label-sm text-label-sm text-tertiary font-medium">
-          Under 24 hours average response SLA for recruiters & clients in UAE/Global.
+          Based in Dubai. I reply to recruiters as quickly as I can, usually the same day.
         </span>
       </div>
     </div>

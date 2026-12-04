@@ -1,6 +1,6 @@
 /**
  * @file src/app/projects/page.tsx
- * @description Comprehensive Commercial Projects Directory
+ * @description Directory of all live projects
  * Features: Dynamic Category Filters, Real-Time Search, Shipped Status Counters,
  * and Responsive Grid with Branded Thumbnail Fallbacks.
  */
@@ -122,7 +122,7 @@ export default function ProjectsPage() {
                 </span>
               </h1>
               <p className="font-body-lg text-body-lg text-on-surface-variant max-w-3xl pt-1 leading-relaxed">
-                A comprehensive archive of high-throughput web platforms, SaaS ecosystems, cross-platform mobile apps, and agentic AI automations delivered from discovery to scaled production.
+                Every live project I delivered at Esight Business Solutions, from LMS, CRM and marketplace platforms to business websites. Click any card to open the live site.
               </p>
             </div>
 
@@ -165,15 +165,6 @@ export default function ProjectsPage() {
                   </div>
                 </div>
 
-                {/* 100% CSAT Banner */}
-                <div className="flex flex-col items-center justify-center py-2 px-3 rounded-xl bg-surface-container-high/80 text-center">
-                  <span className="font-display text-base sm:text-lg text-tertiary-fixed font-bold leading-none">
-                    100%
-                  </span>
-                  <span className="font-label-sm text-[10px] text-on-surface-variant uppercase font-semibold mt-1 tracking-wider">
-                    CSAT
-                  </span>
-                </div>
               </div>
             </div>
           </div>

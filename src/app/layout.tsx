@@ -24,24 +24,23 @@ const siteUrl =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Sebin Mathew | Technical Project Manager & Full Stack Developer",
+    default: "Sebin Mathew | Technical Project Coordinator, Dubai",
     template: "%s | Sebin Mathew",
   },
   description:
-    "Portfolio of Sebin Mathew — Technical Project Manager & Full Stack Developer based in Dubai, UAE. Shipped 33+ commercial web, SaaS, and mobile products across fintech, logistics, and enterprise ecosystems.",
+    "Sebin Mathew is a technical project coordinator with a full-stack background, based in Dubai and available immediately. 33+ live web, SaaS and mobile projects, including an LMS app for 2,000+ students and a 318-listing property marketplace.",
   keywords: [
     "Sebin Mathew",
-    "Technical Project Manager",
+    "Technical Project Coordinator",
+    "Junior Technical Project Manager",
     "Full Stack Developer",
     "Dubai TPM",
-    "Tech Lead Dubai",
+    "Project Coordinator Dubai",
     "Agile Delivery",
-    "Scrum Master",
     "PRD Authoring",
     "MERN Stack",
     "Next.js",
     "Software Product Management",
-    "SaaS Architecture",
     "Dubai Tech Jobs",
   ],
   authors: [{ name: "Sebin Mathew", url: siteUrl }],
@@ -51,9 +50,9 @@ export const metadata: Metadata = {
     canonical: siteUrl,
   },
   openGraph: {
-    title: "Sebin Mathew | Technical Project Manager & Full Stack Developer",
+    title: "Sebin Mathew | Technical Project Coordinator, Dubai",
     description:
-      "Technical Project Manager & Full Stack Developer based in Dubai. 33+ verified commercial web, SaaS, and mobile products shipped with 100% CSAT.",
+      "Technical project coordinator with a full-stack background, based in Dubai. 33+ live web, SaaS and mobile projects.",
     url: siteUrl,
     siteName: "Sebin Mathew Portfolio",
     locale: "en_US",
@@ -63,16 +62,16 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Sebin Mathew — Technical Project Manager | Full Stack Developer",
+        alt: "Sebin Mathew, Technical Project Coordinator",
         type: "image/png",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sebin Mathew | Technical Project Manager & Full Stack Developer",
+    title: "Sebin Mathew | Technical Project Coordinator, Dubai",
     description:
-      "Technical Project Manager & Full Stack Developer based in Dubai. 33+ verified commercial products shipped with 100% CSAT.",
+      "Technical project coordinator with a full-stack background, based in Dubai. 33+ live web, SaaS and mobile projects.",
     images: ["/og-image.png"],
   },
   icons: {

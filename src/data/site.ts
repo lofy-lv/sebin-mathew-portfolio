@@ -6,12 +6,12 @@
 
 export const siteConfig = {
   name: "Sebin Mathew",
-  title: "Technical Project Manager | Full Stack Developer",
-  shortRole: "TPM · Tech Lead",
+  title: "Technical Project Coordinator | Full-Stack Background",
+  shortRole: "Technical Project Coordinator",
   certifications: "Cloud",
-  bio: "I've taken 33+ web, SaaS and mobile projects from first idea to live launch, with a hands-on background in MERN, Next.js, APIs and AI tools.",
+  bio: "I've taken 33+ web, SaaS and mobile projects from first idea to live launch at a software agency, including an LMS app for 2,000+ students and a 318-listing property marketplace. Before that I was a full-stack developer, so I can talk to engineers in their own language.",
   fullBio:
-    "My journey began with a rigorous foundation in mechanical engineering, instilling a disciplined, systems-first approach to diagnosing complex challenges, eliminating operational bottlenecks, and architecting robust technical workflows with zero margin for error.\n\nTransitioning into full-stack software development with the MERN stack and Next.js, I evolved into a Technical Project Manager who bridges executive business vision with engineering execution. At Esight Business Solutions, I lead cross-functional development across 33+ commercial web, SaaS, and mobile initiatives—authoring airtight PRDs, driving agile sprint cadences in Jira, aligning client stakeholders, and orchestrating zero-downtime production releases.\n\nNow based in Dubai and available immediately, I combine hands-on technical literacy (MERN, Next.js, REST APIs, Cloudflare/DevOps) with cutting-edge AI-assisted workflows to accelerate delivery velocity, safeguard software quality, and drive measurable ROI for Dubai and international enterprises.",
+    "I started out in mechanical engineering: workshop jobs, then running engine tests at Ashok Leyland. That work taught me to follow a process, check every step and find the real cause when something fails. I moved into IT, learned networking and then software development, and joined Soften Technologies as a junior MERN developer in 2024.\n\nSince January 2025 I have been the technical project manager and coordinator at Esight Business Solutions, a software agency in Kochi. I report directly to the CEO, run 3–5 projects at a time with a team of 9–15 developers, QA engineers and designers, and have taken 33+ projects live. I write the PRDs, run the sprints, coordinate testing and client approvals, and set up hosting, DNS and SSL for launch myself.\n\nI am now in Dubai, available to join immediately, and looking for a technical project coordinator or junior technical PM role where a mix of delivery and hands-on technical skills is useful.",
   availability: {
     status: "Available Immediately in Dubai",
     subtitle: "Open to opportunities · Based in Dubai",
@@ -54,8 +54,7 @@ export const siteConfig = {
     shipped: 33,
     ongoing: 0,
     planning: 0,
-    csat: "100%",
-  },
+      },
 };
 
 export const site = siteConfig;

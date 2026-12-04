@@ -14,14 +14,14 @@ export const experienceData: ExperienceItem[] = [
     current: true,
     color: "secondary",
     description:
-      "Directing the full SDLC across 33+ commercial web, SaaS, and mobile initiatives. Translating client requirements into functional PRDs, orchestrating cross-functional agile teams in Jira, and managing production releases.",
+      "Technical project manager and coordinator at a Kochi software agency, reporting directly to the CEO. I take client projects from requirements to launch: web, SaaS and mobile.",
     highlights: [
-      "Directed end-to-end SDLC across 33+ web, SaaS, and mobile platforms delivered for UAE and global clients.",
-      "Authored airtight PRDs, technical specifications, user stories, acceptance criteria, and system architecture blueprints.",
-      "Managed project backlogs, sprint planning, task assignments, and daily scrums in Jira and ClickUp across frontend, backend, QA, and design teams.",
-      "Orchestrated Cloudflare DNS, SSL issuance, hosting environments, and zero-downtime production cutovers.",
-      "Conducted UAT verification, defect resolution, and pre-launch risk mitigation to ensure 100% production readiness.",
-      "Leveraged AI development tools (Antigravity, Cursor, Claude Code, ChatGPT) to accelerate prototyping and documentation cycles by 40%.",
+      "Delivered 33+ live client projects in under two years: SaaS, marketplace, LMS and CRM platforms plus 28 business websites.",
+      "Ran 3–5 projects in parallel with a team of 9–15 developers, QA engineers and designers. Small websites typically went live in about two weeks; software products took 1–3 months from discovery to launch.",
+      "Turned client requirements into PRDs, user stories and acceptance criteria, and presented solution proposals to clients before build.",
+      "Ran sprint planning, backlog prioritisation and task assignment in Jira and ClickUp, and kept the CEO and clients updated with progress logs.",
+      "Coordinated QA, UAT and client sign-off, then handled launch setup myself: hosting, DNS, SSL, Cloudflare, domains and business email.",
+      "Used AI tools such as Claude Code and Cursor to speed up specifications, prototypes and documentation.",
     ],
   },
   {
@@ -31,12 +31,12 @@ export const experienceData: ExperienceItem[] = [
     current: false,
     color: "tertiary",
     description:
-      "Engineered responsive React.js user interfaces, developed secure Node.js/Express.js REST APIs, designed MongoDB schemas, and conducted rigorous Postman API validation.",
+      "Junior developer on a MERN team, building React interfaces and Node.js/Express APIs.",
     highlights: [
-      "Built and maintained responsive frontend interfaces and reusable component libraries using React.js and modern CSS.",
+      "Built responsive React interfaces and reusable UI components from team wireframes.",
       "Developed and tested RESTful API endpoints with Node.js and Express.js, connecting frontend modules to MongoDB databases.",
-      "Normalized MongoDB schemas, optimized query aggregations, and documented routes with Postman test suites.",
-      "Collaborated in daily standups and sprint reviews, adhering to Git/GitHub version control and code review standards.",
+      "Documented API routes, tested endpoints in Postman and fixed the bugs they found.",
+      "Worked in daily stand-ups and sprint reviews, using Git and GitHub for version control and code reviews.",
     ],
   },
 ];
@@ -45,12 +45,17 @@ export const educationData = [
   {
     degree: "Bachelor of Computer Applications (BCA)",
     institution: "Manipal University Jaipur",
-    status: "Currently Pursuing",
+    status: "Expected 2028",
   },
   {
     degree: "Full Stack Development Certification (MERN Stack)",
     institution: "Soften Technologies",
     status: "Certified (2024)",
+  },
+  {
+    degree: "CCNA · IOSH",
+    institution: "Networking and workplace safety",
+    status: "2023 · 2022",
   },
   {
     degree: "Diploma in Mechanical Engineering",

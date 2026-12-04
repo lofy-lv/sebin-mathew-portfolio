@@ -14,12 +14,9 @@ export function Footer() {
               <span className="font-headline-sm text-headline-sm text-on-surface">
                 {siteConfig.name}
               </span>
-              <span className="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary font-medium">
-                PMP · CSM
-              </span>
             </div>
             <p className="font-body-md text-body-md text-on-surface-variant max-w-sm">
-              Technical Project Manager & Full Stack Developer delivering 33+ web, SaaS, and AI products across fintech, logistics, and enterprise ecosystems.
+              Technical project coordinator with a full-stack background. 33+ live web, SaaS and mobile projects. Based in Dubai.
             </p>
           </div>
 
