@@ -2,17 +2,17 @@
  * @file src/data/skills.ts
  * @description Technical Skills & Tools Data Catalog
  * Contains 32 curated technologies organized into 4 core categories:
- * Agile & PM (8), Code & APIs (12), AI Workflows (7), and Cloud & DevOps (6).
+ * Agile & PM (8), Code & APIs (12), AI Workflows (6), and Cloud & DevOps (8).
  */
 
 import { SkillCategory, SkillItem } from "@/types";
 
 export const skillCategories: { id: SkillCategory; label: string }[] = [
-  { id: "all", label: "All Stack (33)" },
+  { id: "all", label: "All Stack (34)" },
   { id: "agile", label: "Agile & PM (8)" },
   { id: "code", label: "Code & APIs (12)" },
-  { id: "ai", label: "AI Workflows (7)" },
-  { id: "devops", label: "Cloud & DevOps (6)" },
+  { id: "ai", label: "AI Workflows (6)" },
+  { id: "devops", label: "Cloud & DevOps (8)" },
 ];
 
 export const skillsData: SkillItem[] = [
@@ -214,11 +214,18 @@ export const skillsData: SkillItem[] = [
     brandColor: "#3CDDC7",
   },
   {
-    id: "n8n",
-    name: "n8n Automation",
-    category: "ai",
-    iconKey: "n8n",
-    brandColor: "#EA4B71",
+    id: "google-workspace",
+    name: "Google Workspace",
+    category: "devops",
+    iconKey: "google-workspace",
+    brandColor: "#4285F4",
+  },
+  {
+    id: "email-dns",
+    name: "SPF / DKIM / DMARC",
+    category: "devops",
+    iconKey: "email-dns",
+    brandColor: "#EA4335",
   },
   {
     id: "cloudflare",

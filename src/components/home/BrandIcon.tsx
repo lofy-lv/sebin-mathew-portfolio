@@ -5,6 +5,8 @@ import {
   SiTrello,
   SiNotion,
   SiJavascript,
+  SiGoogle,
+  SiGmail,
   SiTypescript,
   SiReact,
   SiNextdotjs,
@@ -248,6 +250,10 @@ export function BrandIcon({ iconKey, size = 28, className = "" }: BrandIconProps
     case "dns-config":
       return <Globe size={size} className={className} />;
 
+    case "google-workspace":
+      return <SiGoogle size={size} className={className} />;
+    case "email-dns":
+      return <SiGmail size={size} className={className} />;
     default:
       return <Sparkles size={size} className={className} />;
   }
