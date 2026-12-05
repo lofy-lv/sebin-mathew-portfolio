@@ -53,7 +53,7 @@ export function AboutSection() {
       color: "text-primary",
       bg: "bg-primary/10",
       border: "border-primary/20",
-      desc: "Hosting setup, DNS, SSL, Cloudflare, domains and business email",
+      desc: "Hosting, DNS and email records (MX, SPF, DKIM, DMARC), SSL, Cloudflare and Google Workspace",
     },
     {
       title: "Client Communication",
