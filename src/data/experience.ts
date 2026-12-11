@@ -25,13 +25,13 @@ export const experienceData: ExperienceItem[] = [
     ],
   },
   {
-    role: "Junior MERN Stack Developer",
+    role: "MERN Stack Developer",
     company: "Soften Technologies",
     period: "Jul 2024 - Dec 2024",
     current: false,
     color: "tertiary",
     description:
-      "Junior developer on a MERN team, building React interfaces and Node.js/Express APIs.",
+      "Developer on a MERN team, building React interfaces and Node.js/Express APIs.",
     highlights: [
       "Built responsive React interfaces and reusable UI components from team wireframes.",
       "Developed and tested RESTful API endpoints with Node.js and Express.js, connecting frontend modules to MongoDB databases.",
